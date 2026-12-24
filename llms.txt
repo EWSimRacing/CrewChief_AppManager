@@ -1,0 +1,8 @@
+# Crew Chief App Manager (CCAM)
+
+> Free, open-source (GPL v3) Windows tool by EWSimRacing that automatically starts Crew Chief when a supported racing sim launches and closes it when you exit. Supported sims: iRacing, Le Mans Ultimate, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Automobilista 2, rFactor 2, RaceRoom Racing Experience. Install via Install.bat, which creates a Windows scheduled task; uninstall via Uninstall.bat.
+
+## Links
+
+- [Repository](https://github.com/EWSimRacing/CrewChief_AppManager)
+- [EWSimRacing](https://ewsimracing.gg)
